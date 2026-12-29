@@ -1,0 +1,93 @@
+# Build directories
+build/
+**/build/
+out/
+bin/
+obj/
+cmake-build-*/
+x64/
+x86/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+
+# CMake & Ninja generated files
+generated/
+**/generated/
+CMakeFiles/
+CMakeCache.txt
+CMakeScripts/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+*.ninja
+.ninja_deps
+.ninja_log
+CMakeUserPresets.json
+
+# Compiled object files & precompiled headers
+*.o
+*.obj
+*.lo
+*.d
+*.gch
+*.pch
+*.mod
+
+# Static & shared libraries
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exp
+
+# Executables & debug symbols
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+*.idb
+*.dSYM/
+*.su
+*.map
+01_Demo/app
+
+# MSVC / Visual Studio
+.vs/
+*.sln.docstates
+*.suo
+*.user
+*.userosv
+*.VC.db
+*.VC.VC.opendb
+*.opensdf
+*.sdf
+*.ipch/
+*.tlog
+
+# JetBrains / CLion / Xcode
+.idea/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# Editors / temporary files
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.log
+
+# OS metadata
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
